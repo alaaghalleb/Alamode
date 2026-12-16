@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- Type des familles -->
+    <xs:simpleType name="FamilleType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Vetements"/>
+            <xs:enumeration value="Hijabs"/>
+            <xs:enumeration value="Accessoires"/>
+            <xs:enumeration value="Sacs"/>
+            <xs:enumeration value="Chaussures"/>
+            <xs:enumeration value="Parfums"/>
+            <xs:enumeration value="Bijoux"/>
+            <xs:enumeration value="Coffrets cadeaux"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Type du prix -->
+    <xs:simpleType name="PrixType">
+        <xs:restriction base="xs:decimal">
+            <xs:minExclusive value="0"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Type des quantites -->
+    <xs:simpleType name="QuantiteType">
+        <xs:restriction base="xs:nonNegativeInteger"/>
+    </xs:simpleType>
+
+    <!-- Element racine -->
+    <xs:element name="catalogue">
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="produit" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+
+                            <xs:element name="famille" type="FamilleType"/>
+                            <xs:element name="designation" type="xs:string"/>
+                            <xs:element name="prix_unitaire" type="PrixType"/>
+                            <xs:element name="quantite_stock" type="QuantiteType"/>
+                            <xs:element name="quantite_minimale" type="QuantiteType"/>
+                            <xs:element name="depot" type="xs:string"/>
+                            <xs:element name="fournisseur_id" type="QuantiteType"/>
+
+                        </xs:sequence>
+
+                        <xs:attribute name="code" use="required">
+                            <xs:simpleType>
+                                <xs:restriction base="xs:string">
+                                    <xs:pattern value="P[0-9]{3}"/>
+                                </xs:restriction>
+                            </xs:simpleType>
+                        </xs:attribute>
+
+                        <xs:attribute name="devise" default="TND">
+                            <xs:simpleType>
+                                <xs:restriction base="xs:string">
+                                    <xs:enumeration value="TND"/>
+                                    <xs:enumeration value="EUR"/>
+                                    <xs:enumeration value="USD"/>
+                                </xs:restriction>
+                            </xs:simpleType>
+                        </xs:attribute>
+
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+
+        <!-- Unicite des codes -->
+        <xs:unique name="codeUnique">
+            <xs:selector xpath="produit"/>
+            <xs:field xpath="@code"/>
+        </xs:unique>
+
+    </xs:element>
+
+</xs:schema>

@@ -1,0 +1,35 @@
+
+(: ============================================== :)
+(: PARTIE 2 : REQUETES XPATH - MODESTSTYLE        :)
+(: ============================================== :)
+
+
+(: REQUETE 1 : Afficher toutes les designations des produits :)
+/catalogue/produit/designation
+
+
+(: REQUETE 2 : Afficher les produits de la famille Vetements :)
+
+/catalogue/produit[famille='Vetements']
+
+
+(: REQUETE 3 : Afficher les designations des produits
+   dont le prix unitaire est superieur a 100 DT :)
+
+/catalogue/produit[prix_unitaire > 100]/designation
+
+
+(: REQUETE 4 : Afficher les produits dont le stock est inferieur
+   ou egal a la quantite minimale (alerte de stock) :)
+
+/catalogue/produit[quantite_stock <= quantite_minimale]
+
+
+(: REQUETE 5 : Afficher les codes des produits du Depot Central :)
+
+/catalogue/produit[depot='Dépôt Central']/@code
+
+
+(: REQUETE 6 : Compter le nombre total de produits du catalogue :)
+
+count(/catalogue/produit)

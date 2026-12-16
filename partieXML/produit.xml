@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogue SYSTEM "produit.dtd">
+<?xml-stylesheet type="text/xsl" href="produit.xsl"?>
+<catalogue
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="produit.xsd">
+
+    <produit code="P101" devise="TND">
+        <famille>Vetements</famille>
+        <designation>Abaya Classique Premium</designation>
+        <prix_unitaire>189</prix_unitaire>
+        <quantite_stock>15</quantite_stock>
+        <quantite_minimale>5</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>1</fournisseur_id>
+    </produit>
+
+    <produit code="P102" devise="TND">
+        <famille>Vetements</famille>
+        <designation>Kimono Long Elegant</designation>
+        <prix_unitaire>159</prix_unitaire>
+        <quantite_stock>3</quantite_stock>
+        <quantite_minimale>5</quantite_minimale>
+        <depot>Depot Nord</depot>
+        <fournisseur_id>2</fournisseur_id>
+    </produit>
+
+    <produit code="P103" devise="TND">
+        <famille>Vetements</famille>
+        <designation>Ensemble Deux Pieces</designation>
+        <prix_unitaire>229</prix_unitaire>
+        <quantite_stock>12</quantite_stock>
+        <quantite_minimale>4</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>1</fournisseur_id>
+    </produit>
+
+    <produit code="P104" devise="TND">
+        <famille>Vetements</famille>
+        <designation>Jupe Plissee Satinee</designation>
+        <prix_unitaire>119</prix_unitaire>
+        <quantite_stock>4</quantite_stock>
+        <quantite_minimale>6</quantite_minimale>
+        <depot>Depot Sud</depot>
+        <fournisseur_id>3</fournisseur_id>
+    </produit>
+
+    <produit code="P105" devise="TND">
+        <famille>Vetements</famille>
+        <designation>Robe Longue Soiree</designation>
+        <prix_unitaire>249</prix_unitaire>
+        <quantite_stock>8</quantite_stock>
+        <quantite_minimale>3</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>2</fournisseur_id>
+    </produit>
+
+    <produit code="P106" devise="TND">
+        <famille>Hijabs</famille>
+        <designation>Hijab Premium Jersey</designation>
+        <prix_unitaire>39</prix_unitaire>
+        <quantite_stock>25</quantite_stock>
+        <quantite_minimale>10</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>4</fournisseur_id>
+    </produit>
+
+    <produit code="P107" devise="TND">
+        <famille>Hijabs</famille>
+        <designation>Hijab Satin Luxe</designation>
+        <prix_unitaire>49</prix_unitaire>
+        <quantite_stock>3</quantite_stock>
+        <quantite_minimale>8</quantite_minimale>
+        <depot>Depot Nord</depot>
+        <fournisseur_id>4</fournisseur_id>
+    </produit>
+
+    <produit code="P108" devise="TND">
+        <famille>Hijabs</famille>
+        <designation>Hijab Mousseline</designation>
+        <prix_unitaire>45</prix_unitaire>
+        <quantite_stock>20</quantite_stock>
+        <quantite_minimale>8</quantite_minimale>
+        <depot>Depot Sud</depot>
+        <fournisseur_id>4</fournisseur_id>
+    </produit>
+
+    <produit code="P109" devise="TND">
+        <famille>Hijabs</famille>
+        <designation>Hijab Coton Premium</designation>
+        <prix_unitaire>35</prix_unitaire>
+        <quantite_stock>18</quantite_stock>
+        <quantite_minimale>6</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>4</fournisseur_id>
+    </produit>
+
+    <produit code="P110" devise="TND">
+        <famille>Accessoires</famille>
+        <designation>Aimants pour Hijab</designation>
+        <prix_unitaire>19</prix_unitaire>
+        <quantite_stock>30</quantite_stock>
+        <quantite_minimale>10</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>5</fournisseur_id>
+    </produit>
+
+    <produit code="P111" devise="TND">
+        <famille>Accessoires</famille>
+        <designation>Bonnet Sous-Hijab</designation>
+        <prix_unitaire>25</prix_unitaire>
+        <quantite_stock>2</quantite_stock>
+        <quantite_minimale>8</quantite_minimale>
+        <depot>Depot Nord</depot>
+        <fournisseur_id>5</fournisseur_id>
+    </produit>
+
+    <produit code="P112" devise="TND">
+        <famille>Accessoires</famille>
+        <designation>Broche Elegante</designation>
+        <prix_unitaire>29</prix_unitaire>
+        <quantite_stock>15</quantite_stock>
+        <quantite_minimale>5</quantite_minimale>
+        <depot>Depot Sud</depot>
+        <fournisseur_id>5</fournisseur_id>
+    </produit>
+
+    <produit code="P113" devise="TND">
+        <famille>Accessoires</famille>
+        <designation>Manchettes Premium</designation>
+        <prix_unitaire>35</prix_unitaire>
+        <quantite_stock>4</quantite_stock>
+        <quantite_minimale>6</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>5</fournisseur_id>
+    </produit>
+
+    <produit code="P114" devise="TND">
+        <famille>Sacs</famille>
+        <designation>Sac Bandouliere</designation>
+        <prix_unitaire>189</prix_unitaire>
+        <quantite_stock>10</quantite_stock>
+        <quantite_minimale>3</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>6</fournisseur_id>
+    </produit>
+
+    <produit code="P115" devise="TND">
+        <famille>Sacs</famille>
+        <designation>Tote Bag Elegant</designation>
+        <prix_unitaire>129</prix_unitaire>
+        <quantite_stock>3</quantite_stock>
+        <quantite_minimale>5</quantite_minimale>
+        <depot>Depot Nord</depot>
+        <fournisseur_id>6</fournisseur_id>
+    </produit>
+
+    <produit code="P116" devise="TND">
+        <famille>Chaussures</famille>
+        <designation>Mocassins Femme</designation>
+        <prix_unitaire>179</prix_unitaire>
+        <quantite_stock>9</quantite_stock>
+        <quantite_minimale>3</quantite_minimale>
+        <depot>Depot Sud</depot>
+        <fournisseur_id>7</fournisseur_id>
+    </produit>
+
+    <produit code="P117" devise="TND">
+        <famille>Chaussures</famille>
+        <designation>Ballerines Elegantes</designation>
+        <prix_unitaire>149</prix_unitaire>
+        <quantite_stock>2</quantite_stock>
+        <quantite_minimale>5</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>7</fournisseur_id>
+    </produit>
+
+    <produit code="P118" devise="TND">
+        <famille>Parfums</famille>
+        <designation>Parfum Floral</designation>
+        <prix_unitaire>159</prix_unitaire>
+        <quantite_stock>12</quantite_stock>
+        <quantite_minimale>4</quantite_minimale>
+        <depot>Depot Central</depot>
+        <fournisseur_id>8</fournisseur_id>
+    </produit>
+
+    <produit code="P119" devise="TND">
+        <famille>Bijoux</famille>
+        <designation>Bracelet Elegant</designation>
+        <prix_unitaire>89</prix_unitaire>
+        <quantite_stock>3</quantite_stock>
+        <quantite_minimale>6</quantite_minimale>
+        <depot>Depot Nord</depot>
+        <fournisseur_id>8</fournisseur_id>
+    </produit>
+
+    <produit code="P120" devise="TND">
+        <famille>Coffrets cadeaux</famille>
+        <designation>Coffret Hijab et Accessoires</designation>
+        <prix_unitaire>119</prix_unitaire>
+        <quantite_stock>10</quantite_stock>
+        <quantite_minimale>3</quantite_minimale>
+        <depot>Depot Sud</depot>
+        <fournisseur_id>8</fournisseur_id>
+    </produit>
+
+</catalogue>

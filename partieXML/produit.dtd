@@ -1,0 +1,28 @@
+<!ELEMENT catalogue (produit+)>
+
+<!ELEMENT produit (
+    famille,
+    designation,
+    prix_unitaire,
+    quantite_stock,
+    quantite_minimale,
+    depot,
+    fournisseur_id
+)>
+
+<!ATTLIST produit
+    code ID #REQUIRED
+    devise (TND | EUR | USD) "TND"
+>
+<!ATTLIST catalogue
+    xmlns:xsi CDATA #IMPLIED
+    xsi:noNamespaceSchemaLocation CDATA #IMPLIED
+>
+
+<!ELEMENT famille (#PCDATA)>
+<!ELEMENT designation (#PCDATA)>
+<!ELEMENT prix_unitaire (#PCDATA)>
+<!ELEMENT quantite_stock (#PCDATA)>
+<!ELEMENT quantite_minimale (#PCDATA)>
+<!ELEMENT depot (#PCDATA)>
+<!ELEMENT fournisseur_id (#PCDATA)>

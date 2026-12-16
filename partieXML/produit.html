@@ -1,0 +1,291 @@
+<html>
+<head>
+<title>Etat des Stocks</title>
+<style>
+                body {
+                    font-family: Arial;
+                    margin: 30px;
+                    background-color: #f5f5f5;
+                }
+
+                h1 {
+                    text-align: center;
+                    color: #333;
+                }
+
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    background: white;
+                }
+
+                th, td {
+                    border: 1px solid #ccc;
+                    padding: 10px;
+                    text-align: center;
+                }
+
+                th {
+                    background-color: #333;
+                    color: white;
+                }
+
+                .alerte {
+                    background-color: #f8d7da;
+                    color: #721c24;
+                }
+
+                .ok {
+                    color: #155724;
+                    font-weight: bold;
+                }
+            </style>
+</head>
+<body>
+<h1>&#201;tat des Stocks du Catalogue Produits</h1>
+<table>
+<tr>
+<th>Code</th>
+<th>Famille</th>
+<th>D&#233;signation</th>
+<th>Prix Unitaire</th>
+<th>Stock Actuel</th>
+<th>Seuil Min</th>
+<th>D&#233;p&#244;t</th>
+<th>Statut</th>
+</tr>
+<tr class="normal">
+<td>P105</td>
+<td>Vetements</td>
+<td>Robe Longue Soiree</td>
+<td>249 TND</td>
+<td>8</td>
+<td>3</td>
+<td>Depot Central</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="normal">
+<td>P103</td>
+<td>Vetements</td>
+<td>Ensemble Deux Pieces</td>
+<td>229 TND</td>
+<td>12</td>
+<td>4</td>
+<td>Depot Central</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="normal">
+<td>P101</td>
+<td>Vetements</td>
+<td>Abaya Classique Premium</td>
+<td>189 TND</td>
+<td>15</td>
+<td>5</td>
+<td>Depot Central</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="normal">
+<td>P114</td>
+<td>Sacs</td>
+<td>Sac Bandouliere</td>
+<td>189 TND</td>
+<td>10</td>
+<td>3</td>
+<td>Depot Central</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="normal">
+<td>P116</td>
+<td>Chaussures</td>
+<td>Mocassins Femme</td>
+<td>179 TND</td>
+<td>9</td>
+<td>3</td>
+<td>Depot Sud</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="
+                                    alerte
+                                ">
+<td>P102</td>
+<td>Vetements</td>
+<td>Kimono Long Elegant</td>
+<td>159 TND</td>
+<td>3</td>
+<td>5</td>
+<td>Depot Nord</td>
+<td>
+                                    ALERTE : R&#233;approvisionner
+                                </td>
+</tr>
+<tr class="normal">
+<td>P118</td>
+<td>Parfums</td>
+<td>Parfum Floral</td>
+<td>159 TND</td>
+<td>12</td>
+<td>4</td>
+<td>Depot Central</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="
+                                    alerte
+                                ">
+<td>P117</td>
+<td>Chaussures</td>
+<td>Ballerines Elegantes</td>
+<td>149 TND</td>
+<td>2</td>
+<td>5</td>
+<td>Depot Central</td>
+<td>
+                                    ALERTE : R&#233;approvisionner
+                                </td>
+</tr>
+<tr class="
+                                    alerte
+                                ">
+<td>P115</td>
+<td>Sacs</td>
+<td>Tote Bag Elegant</td>
+<td>129 TND</td>
+<td>3</td>
+<td>5</td>
+<td>Depot Nord</td>
+<td>
+                                    ALERTE : R&#233;approvisionner
+                                </td>
+</tr>
+<tr class="
+                                    alerte
+                                ">
+<td>P104</td>
+<td>Vetements</td>
+<td>Jupe Plissee Satinee</td>
+<td>119 TND</td>
+<td>4</td>
+<td>6</td>
+<td>Depot Sud</td>
+<td>
+                                    ALERTE : R&#233;approvisionner
+                                </td>
+</tr>
+<tr class="normal">
+<td>P120</td>
+<td>Coffrets cadeaux</td>
+<td>Coffret Hijab et Accessoires</td>
+<td>119 TND</td>
+<td>10</td>
+<td>3</td>
+<td>Depot Sud</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="
+                                    alerte
+                                ">
+<td>P119</td>
+<td>Bijoux</td>
+<td>Bracelet Elegant</td>
+<td>89 TND</td>
+<td>3</td>
+<td>6</td>
+<td>Depot Nord</td>
+<td>
+                                    ALERTE : R&#233;approvisionner
+                                </td>
+</tr>
+<tr class="
+                                    alerte
+                                ">
+<td>P107</td>
+<td>Hijabs</td>
+<td>Hijab Satin Luxe</td>
+<td>49 TND</td>
+<td>3</td>
+<td>8</td>
+<td>Depot Nord</td>
+<td>
+                                    ALERTE : R&#233;approvisionner
+                                </td>
+</tr>
+<tr class="normal">
+<td>P108</td>
+<td>Hijabs</td>
+<td>Hijab Mousseline</td>
+<td>45 TND</td>
+<td>20</td>
+<td>8</td>
+<td>Depot Sud</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="normal">
+<td>P106</td>
+<td>Hijabs</td>
+<td>Hijab Premium Jersey</td>
+<td>39 TND</td>
+<td>25</td>
+<td>10</td>
+<td>Depot Central</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="normal">
+<td>P109</td>
+<td>Hijabs</td>
+<td>Hijab Coton Premium</td>
+<td>35 TND</td>
+<td>18</td>
+<td>6</td>
+<td>Depot Central</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="
+                                    alerte
+                                ">
+<td>P113</td>
+<td>Accessoires</td>
+<td>Manchettes Premium</td>
+<td>35 TND</td>
+<td>4</td>
+<td>6</td>
+<td>Depot Central</td>
+<td>
+                                    ALERTE : R&#233;approvisionner
+                                </td>
+</tr>
+<tr class="normal">
+<td>P112</td>
+<td>Accessoires</td>
+<td>Broche Elegante</td>
+<td>29 TND</td>
+<td>15</td>
+<td>5</td>
+<td>Depot Sud</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+<tr class="
+                                    alerte
+                                ">
+<td>P111</td>
+<td>Accessoires</td>
+<td>Bonnet Sous-Hijab</td>
+<td>25 TND</td>
+<td>2</td>
+<td>8</td>
+<td>Depot Nord</td>
+<td>
+                                    ALERTE : R&#233;approvisionner
+                                </td>
+</tr>
+<tr class="normal">
+<td>P110</td>
+<td>Accessoires</td>
+<td>Aimants pour Hijab</td>
+<td>19 TND</td>
+<td>30</td>
+<td>10</td>
+<td>Depot Central</td>
+<td><span class="ok">Stock OK</span></td>
+</tr>
+</table>
+</body>
+</html>
